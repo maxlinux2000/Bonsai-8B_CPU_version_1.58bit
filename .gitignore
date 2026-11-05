@@ -1,0 +1,8 @@
+# Motor compilado (lo genera 1_install_bonsai_engine.sh)
+llama.cpp/
+
+# Modelos descargados (los genera 2_download_bonsai_8b.sh)
+models/
+
+# Red de seguridad: nunca subir ficheros de modelo, estén donde estén
+*.gguf
