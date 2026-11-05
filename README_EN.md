@@ -1,6 +1,6 @@
 # Bonsai-8B on CPU (1.58-bit ternary)
 
-🇬🇧 English · [🇪🇸 Español](README.es.md)
+🇬🇧 English · [🇪🇸 Español](README.md)
 
 Run **Ternary Bonsai 8B** (a ~1.58-bit ternary model by [PrismML](https://prismml.com), based on Qwen3-8B) on a plain CPU, using [llama.cpp](https://github.com/ggml-org/llama.cpp). No GPU needed. The model file is only ~2.3 GB.
 
